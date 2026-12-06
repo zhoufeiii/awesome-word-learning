@@ -78,6 +78,7 @@ learning resources.
 - [BBC Learning English](https://www.bbc.co.uk/learningenglish) - Lessons, vocabulary, pronunciation, and listening practice.
 - [Vocabulary.com](https://www.vocabulary.com/) - English vocabulary learning and quizzes.
 - [Cambridge Dictionary](https://dictionary.cambridge.org/) - Learner-friendly definitions and examples.
+- [Word Ladder Game](https://getwordladder.com/) - Daily word ladder and word chain puzzles that practice spelling, phonics, and vocabulary transitions without ads or sign-up.
 - [WordMeadow English themes](https://wordmeadow.app/learn/english/from/spanish/themes) - English vocabulary theme cards for Spanish speakers.
 
 ### Spanish
